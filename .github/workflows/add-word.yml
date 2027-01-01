@@ -1,0 +1,53 @@
+name: Add a word
+on:
+  workflow_dispatch:
+    inputs:
+      term:
+        description: "Word (an existing word will be updated)"
+        required: true
+      category:
+        description: "Category"
+        type: choice
+        required: true
+        options: [Life Cover, Health Cover, Investing, Retirement & Goals, Tax Basics, Jargon Buster]
+      meaning:
+        description: "Simple meaning (one or two sentences)"
+        required: true
+      example:
+        description: "Real-life example"
+        required: true
+      question:
+        description: "Question that makes the reader check their own position"
+        required: true
+      tamil:
+        description: "Tamil word (optional)"
+        required: false
+      publish:
+        description: "Date YYYY-MM-DD (leave blank for the next free day)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: add-word
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Save the word
+        env:
+          TERM_NAME: ${{ inputs.term }}
+          CATEGORY: ${{ inputs.category }}
+          MEANING: ${{ inputs.meaning }}
+          EXAMPLE: ${{ inputs.example }}
+          QUESTION: ${{ inputs.question }}
+          TAMIL: ${{ inputs.tamil }}
+          PUBLISH: ${{ inputs.publish }}
+        run: node "$(find . -path '*/scripts/add-word.js' | head -n 1)"
+      - name: Commit
+        run: |
+          git config user.name "glossary-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git diff --cached --quiet || git commit -m "Update glossary"
+          git push
