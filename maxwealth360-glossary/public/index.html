@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Money Words | MAXWEALTH360 Glossary</title>
+<meta name="description" content="Insurance, investing and tax words explained simply, with a new word every day.">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1f3f;--ink:#13233b;--soft:#52617a;--green:#0a6b4b;--mint:#e5f3ed;--gold:#c9a24b;--line:#d8dfe9;--bg:#f6f8fb}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Mukta Malar",system-ui,sans-serif}
+h1,h2,h3,.word{font-family:Literata,Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{background:var(--navy);color:#fff;padding:20px 0 32px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:32px}
+.brand{font-weight:700;color:#fff;text-decoration:none}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+.top p{color:#cdd7e6;max-width:44ch}
+#q{width:100%;min-height:52px;border:0;border-radius:8px;padding:0 16px;background:#fff;color:var(--ink)}
+.today{background:#fff;color:var(--ink);border-radius:12px;padding:24px;border-top:5px solid var(--gold)}
+.today .word{font-size:30px;margin:4px 0}.ta{color:var(--green);font-weight:600}
+.muted{color:var(--soft)}
+.btn{min-height:46px;border-radius:8px;border:1px solid var(--green);background:#fff;color:var(--green);font-weight:700;padding:8px 18px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.main{background:var(--green);color:#fff}.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:24px 0 16px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 16px;min-height:46px;font-weight:700;color:var(--soft)}
+.tabs [aria-selected=true]{color:var(--navy);border-color:var(--gold)}
+.pills,.az{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.pills button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 14px;min-height:40px}
+.pills [aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.az{gap:2px}.az button{min-width:34px;min-height:38px;border:0;background:none;font-weight:700;color:var(--green);border-radius:6px}
+.az button:disabled{color:#a9b4c5;cursor:default}.az [aria-pressed=true]{background:var(--navy);color:#fff}
+#list{display:grid;align-items:start;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:12px}
+.entry{text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:18px 0;display:block;width:100%}
+.entry .word{font-size:22px;color:var(--navy);display:block}.entry:hover .word{color:var(--green)}
+.entry span{display:block}.entry .ta{font-size:15px}
+.study{max-width:620px;margin:24px auto;min-height:340px}
+.card{width:100%;min-height:250px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;text-align:center;display:grid;place-content:center;gap:10px}
+.card .word{font-size:32px;color:var(--navy)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.row .btn{flex:1}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-top:10px;min-height:48px}
+.opt.ok{background:var(--mint);border-color:var(--green);font-weight:700}.opt.no{background:#fbeaea;border-color:#b23b3b}
+dialog{border:0;border-radius:12px;padding:0;width:min(600px,calc(100vw - 24px));max-height:92dvh;color:var(--ink)}
+dialog::backdrop{background:rgba(11,31,63,.65)}
+.in{padding:26px}.head{display:flex;justify-content:space-between;gap:12px}.head h2{font-size:30px;color:var(--navy)}
+.x{border:0;background:var(--bg);border-radius:8px;min-width:44px;height:44px;font-size:24px;line-height:1}
+.ask{background:var(--mint);border-radius:8px;padding:16px;margin:18px 0}
+label{display:block;font-weight:600;margin-top:14px}
+input:not([type=checkbox]):not(#q),select{width:100%;min-height:46px;border:1px solid #93a1b6;border-radius:8px;padding:6px 12px;background:#fff;margin-top:4px}
+.check{display:flex;gap:10px;font-weight:400;font-size:15px;align-items:start}.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--green)}
+.hp{position:absolute;left:-9999px}.result{font:700 30px Literata,serif;color:var(--navy);margin:14px 0 4px}
+.err{color:#a12727;font-weight:600}
+footer{background:var(--navy);color:#cdd7e6;margin-top:56px;padding:28px 0;font-size:15px}footer a{color:#fff}
+@media(max-width:760px){.top,#list{grid-template-columns:1fr}.top{gap:24px}.bar{margin-bottom:24px}.tabs button{padding:10px;flex:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="bar"><a class="brand" href="./">MAXWEALTH360</a><button class="btn gold" id="talk">Ask a question</button></div>
+  <div class="top"><div><h1>Money words, made simple</h1><p>Insurance, investing and tax terms in plain language. One new word every day.</p>
+  <label for="q" style="margin:0 0 6px">Search a word</label><input id="q" type="search" placeholder="Try premium, nominee or காப்பீடு"></div>
+  <section class="today" id="today" aria-label="Word of the day"></section></div>
+</div></header>
+<main class="wrap">
+  <div class="tabs" role="tablist"><button role="tab" data-v="dict" aria-selected="true">Dictionary</button><button role="tab" data-v="cards" aria-selected="false">Flashcards</button><button role="tab" data-v="quiz" aria-selected="false">Quiz</button></div>
+  <div class="pills" id="cats" aria-label="Category"></div>
+  <section id="dict"><div class="az" id="az" aria-label="First letter"></div><div class="muted" id="count" aria-live="polite"></div><div id="list"></div></section>
+  <section id="cards" class="study" hidden></section><section id="quiz" class="study" hidden></section>
+</main>
+<footer><div class="wrap"><div id="disc"></div><p>For education only. This is not personal financial, insurance or tax advice, and examples are not promises of returns. Check the policy or scheme document before you decide.</p><a href="privacy.html">Privacy notice</a></div></footer>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<script src="config.js"></script>
+<script>
+const C=window.CONFIG,$=s=>document.querySelector(s);
+const h=(tag,p={},...kids)=>{const e=document.createElement(tag);for(const k in p){if(k.startsWith("on"))e[k]=p[k];else if(k==="cls")e.className=p[k];else if(p[k]!==false&&p[k]!=null)e.setAttribute(k,p[k])}e.append(...kids.filter(x=>x!=null&&x!==""));return e};
+const store={get(k,d){try{return JSON.parse(sessionStorage.getItem(k))??d}catch{return d}},set(k,v){try{sessionStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"});
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const words=n=>n>=1e7?(n/1e7).toFixed(2)+" crore":n>=1e5?(n/1e5).toFixed(2)+" lakh":"";
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let T=[],cat="All",letter="",view="dict",viewed=store.get("viewed",[]),used=store.get("used",[]);
+const source=new URLSearchParams(location.search).get("src")||store.get("src","")||"direct";store.set("src",source);
+const pool=()=>T.filter(t=>cat==="All"||t.category===cat);
+const mark=u=>{if(!used.includes(u)){used.push(u);store.set("used",used)}};
+const dlg=$("#dlg");
+function show(title,...kids){dlg.replaceChildren(h("div",{cls:"in"},h("div",{cls:"head"},h("h2",{id:"dt"},title),h("button",{cls:"x","aria-label":"Close",onclick:()=>dlg.close()},"×")),...kids));if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+dlg.onclose=()=>{if(location.hash)history.replaceState(null,"",location.pathname+location.search)};
+
+function list(){
+  const q=$("#q").value.trim().toLowerCase(),base=pool().filter(t=>!q||[t.term,t.tamil,t.meaning].join(" ").toLowerCase().includes(q));
+  const has=new Set(base.map(t=>t.term[0].toUpperCase()));if(letter&&!has.has(letter))letter="";
+  $("#az").replaceChildren(..."ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(l=>h("button",{disabled:has.has(l)?null:"","aria-pressed":l===letter,onclick:()=>{letter=letter===l?"":l;list()}},l)));
+  const r=base.filter(t=>!letter||t.term[0].toUpperCase()===letter);
+  $("#count").textContent=r.length?r.length+(r.length===1?" word":" words"):"No word found. Use “Ask a question” and we will explain it.";
+  $("#list").replaceChildren(...r.map(t=>h("button",{cls:"entry",onclick:()=>openTerm(t)},h("span",{cls:"word"},t.term),t.tamil?h("span",{cls:"ta",lang:"ta"},t.tamil):"",h("span",{cls:"muted"},t.meaning))));
+}
+function openTerm(t){
+  if(!viewed.includes(t.term)){viewed.push(t.term);store.set("viewed",viewed)}
+  history.replaceState(null,"","#"+encodeURIComponent(t.id));
+  const calc=t.category==="Life Cover"?["Check my cover gap",()=>coverCalc(t)]:["Retirement & Goals","Investing"].includes(t.category)?["Check a future cost",()=>costCalc(t)]:null;
+  const share=h("button",{cls:"btn",onclick:async()=>{const d={title:t.term,text:t.term+": "+t.meaning,url:location.href};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(d.text+" "+d.url);share.textContent="Link copied"}}catch{}}},"Share");
+  show(t.term,t.tamil?h("div",{cls:"ta",lang:"ta"},t.tamil):"",h("div",{cls:"muted"},t.category),h("p",{},t.meaning),h("p",{},h("strong",{},"Example: "),t.example),
+    h("div",{cls:"ask"},h("strong",{},"Ask yourself"),h("div",{},t.question)),
+    h("div",{cls:"row"},calc?h("button",{cls:"btn main",onclick:calc[1]},calc[0]):"",h("button",{cls:"btn"+(calc?"":" main"),onclick:()=>lead(t.term)},"Ask about this"),share));
+}
+const num=(id,label,val,max)=>h("label",{},label,h("input",{id,type:"number",inputmode:"decimal",min:0,max,value:val??"",required:""}));
+function calcBox(title,intro,fields,fn,note,t){
+  const out=h("div",{"aria-live":"polite"});
+  const f=h("form",{onsubmit:e=>{e.preventDefault();mark("calculator");const v={};f.querySelectorAll("input").forEach(i=>v[i.id]=+i.value||0);const [big,txt]=fn(v);
+    out.replaceChildren(h("div",{cls:"result"},big),h("p",{},txt),h("p",{cls:"muted"},note),h("button",{cls:"btn main",type:"button",onclick:()=>lead(t.term)},"Ask for a review"))}},
+    ...fields,h("div",{cls:"row"},h("button",{cls:"btn main"},"Calculate"),h("button",{cls:"btn",type:"button",onclick:()=>openTerm(t)},"Back")));
+  show(title,h("p",{},intro),f,out);
+}
+function coverCalc(t){calcBox("Cover gap check","A quick estimate. These figures stay in your browser.",[num("inc","Your yearly income (₹)"),num("own","Your own yearly expenses (₹)"),num("yrs","Working years left",20,60),num("loan","Loans outstanding (₹)",0),num("have","Life cover and savings you already have (₹)",0)],
+  v=>{const need=Math.max(0,v.inc-v.own)*v.yrs+v.loan,g=need-v.have;return g>0?[inr(g)+(words(g)?" ("+words(g)+")":""),"is the estimated gap. Estimated need: "+inr(need)+". Already in place: "+inr(v.have)+"."]:["No gap on this estimate","Estimated need: "+inr(need)+". Already in place: "+inr(v.have)+"."]},
+  "This simple method ignores inflation, salary growth and investment returns, so use it as a starting point.",t)}
+function costCalc(t){calcBox("Future cost check","See what a goal may cost later. These figures stay in your browser.",[num("cost","Cost today (₹)"),num("n","Years from now",10,60),num("i","Assumed yearly price rise (%)",6,30)],
+  v=>{const f=v.cost*Math.pow(1+v.i/100,v.n);return[inr(f)+(words(f)?" ("+words(f)+")":""),"is what "+inr(v.cost)+" today could become in "+v.n+" years."]},
+  "The price rise is your assumption, not a forecast.",t)}
+
+const sel=(id,label,opts)=>h("label",{},label,h("select",{id,required:""},h("option",{value:""},"Choose one"),...opts.map(o=>h("option",{},o))));
+function lead(term=""){
+  const msg=h("div",{"aria-live":"polite"}),btn=h("button",{cls:"btn main",style:"width:100%"},"Request a call back");
+  const f=h("form",{onsubmit:async e=>{e.preventDefault();const g=i=>f.querySelector("#"+i).value.trim();
+    const mobile=g("mob").replace(/\D/g,"").replace(/^(91|0)(?=\d{10}$)/,"");
+    if(!/^[6-9]\d{9}$/.test(mobile)){msg.replaceChildren(h("p",{cls:"err"},"Enter a 10-digit Indian mobile number."));return}
+    const d={name:g("nm"),mobile,goal:g("goal"),timeline:g("when"),cover:g("cov"),term,viewed:viewed.slice(-15),used,source,consent:true,extra:g("mwx")};
+    const text=`Hi ${C.founder}, I am ${d.name}. ${term?`I was reading about "${term}" in the ${C.brand} glossary. `:`I found you through the ${C.brand} glossary. `}Goal: ${d.goal}. Timing: ${d.timeline}.`;
+    const wa=h("a",{cls:"btn main",target:"_blank",rel:"noopener",href:`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(text)}`},"Continue on WhatsApp");
+    let saved=false;
+    if(C.leadEndpoint){btn.disabled=true;btn.textContent="Sending…";try{const r=await fetch(C.leadEndpoint,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});saved=(await r.json()).ok===true}catch{}}
+    saved?show("Request received",h("p",{},`Thank you, ${d.name}. ${C.founder} will contact you. For a faster reply, send the message on WhatsApp.`),wa)
+         :show("One more step",h("p",{},"Your request has not been sent yet. Tap below and send the ready-made message on WhatsApp."),wa);
+  }},
+  h("label",{},"Name",h("input",{id:"nm",autocomplete:"name",maxlength:80,required:""})),
+  h("label",{},"Mobile (WhatsApp)",h("input",{id:"mob",type:"tel",autocomplete:"tel",maxlength:16,required:""})),
+  sel("goal","Main goal",["Family protection","Health cover","Child education","Retirement","Saving and investing","Understand my existing policy"]),
+  sel("when","When do you want to act?",["This month","Within 3 months","Just learning"]),
+  sel("cov","Your current cover",["No cover","Some cover, not sure it is enough","Well covered"]),
+  h("div",{cls:"hp","aria-hidden":"true"},h("input",{id:"mwx",tabindex:-1,autocomplete:"off"})),
+  h("label",{cls:"check"},h("input",{type:"checkbox",required:""}),h("span",{},`I am 18 or over. ${C.brand} may contact me by call or WhatsApp about this request, and may use my answers and the words I opened to prepare and prioritise the reply. `,h("a",{href:"privacy.html",target:"_blank"},"Privacy notice"))),
+  h("div",{cls:"row"},btn),msg);
+  show(term?"Ask about "+term:"Ask a question",h("p",{},"A few answers help us prepare before we speak."),f);
+}
+
+let deck=[],ci=0,flip=false;
+function cards(reset){if(reset){deck=shuffle(pool());ci=0;flip=false}const t=deck[ci],box=$("#cards");if(!t){box.replaceChildren(h("p",{},"No words in this category yet."));return}
+  const c=h("button",{cls:"card",onclick:()=>{flip=!flip;cards();$("#cards .card").focus()}},...(flip?[h("span",{},t.meaning),h("span",{cls:"muted"},t.example)]:[h("span",{cls:"word"},t.term),t.tamil?h("span",{cls:"ta",lang:"ta"},t.tamil):"",h("span",{cls:"muted"},"Tap to see the meaning")]));
+  const go=n=>{ci=(ci+n+deck.length)%deck.length;flip=false;cards()};
+  box.replaceChildren(h("p",{cls:"muted"},`Card ${ci+1} of ${deck.length}`),c,h("div",{cls:"row"},h("button",{cls:"btn",onclick:()=>go(-1)},"Previous"),h("button",{cls:"btn",onclick:()=>openTerm(t)},"Full entry"),h("button",{cls:"btn main",onclick:()=>go(1)},"Next")))}
+let qs=[],qi=0,score=0;
+function quiz(reset){if(reset){qs=shuffle(pool()).slice(0,5);qi=0;score=0}const box=$("#quiz");
+  if(!qs.length){box.replaceChildren(h("p",{},"No words in this category yet."));return}
+  if(qi>=qs.length){mark("quiz");box.replaceChildren(h("h2",{},`You scored ${score} of ${qs.length}`),h("p",{},score===qs.length?"Every answer was right. Now check how these ideas apply to you.":"Review the words you missed, or try a new set."),h("div",{cls:"row"},h("button",{cls:"btn",onclick:()=>quiz(true)},"Try another quiz"),h("button",{cls:"btn main",onclick:()=>lead()},"Ask a question")));return}
+  const t=qs[qi],same=shuffle(T.filter(x=>x!==t&&x.category===t.category)),rest=shuffle(T.filter(x=>x!==t&&x.category!==t.category));
+  const next=h("button",{cls:"btn main",hidden:"",onclick:()=>{qi++;quiz()}},qi===qs.length-1?"See score":"Next question"),fb=h("p",{"aria-live":"polite"});
+  const bs=shuffle([t,...[...same,...rest].slice(0,3)]).map(o=>h("button",{cls:"opt",onclick:e=>{const ok=o===t;if(ok)score++;bs.forEach(b=>{b.disabled=true;if(b.textContent===t.term)b.classList.add("ok")});if(!ok)e.currentTarget.classList.add("no");fb.textContent=(ok?"Correct. ":"The answer is "+t.term+". ")+t.example;next.hidden=false;next.focus()}},o.term));
+  box.replaceChildren(h("p",{cls:"muted"},`Question ${qi+1} of ${qs.length}`),h("h3",{},"Which word means this?"),h("p",{},t.meaning),...bs,fb,h("div",{cls:"row"},next))}
+function setView(v){view=v;document.querySelectorAll("[role=tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===v));["dict","cards","quiz"].forEach(x=>$("#"+x).hidden=x!==v);v==="dict"?list():v==="cards"?cards(true):quiz(true)}
+function pills(){$("#cats").replaceChildren(...["All",...new Set(T.map(t=>t.category))].map(c=>h("button",{"aria-pressed":c===cat,onclick:()=>{cat=c;pills();setView(view)}},c)))}
+document.querySelectorAll("[role=tab]").forEach(b=>b.onclick=()=>setView(b.dataset.v));
+$("#q").oninput=()=>{if(view!=="dict")setView("dict");else list()};$("#talk").onclick=()=>lead();$("#disc").textContent=C.disclosure||"";
+const fromHash=()=>{let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}const t=T.find(x=>x.id===id);if(t)openTerm(t)};window.onhashchange=fromHash;
+(async()=>{try{
+  const all=window.TERMS||await(await fetch("terms.json?d="+today,{cache:"no-cache"})).json();
+  T=all.filter(t=>t.live||t.publish<=today).sort((a,b)=>a.term.localeCompare(b.term));
+  const w=T.find(t=>t.publish===today)||T[Math.floor(Date.parse(today)/864e5)%T.length];
+  $("#today").append(h("div",{cls:"muted"},"Word of the day"),h("div",{cls:"word"},w.term),w.tamil?h("div",{cls:"ta",lang:"ta"},w.tamil):"",h("p",{style:"color:inherit"},w.meaning),h("button",{cls:"btn main",onclick:()=>openTerm(w)},"See example"));
+  pills();setView("dict");fromHash();
+}catch(e){console.error(e);$("#count").textContent="The words could not be loaded. Please refresh the page."}})();
+</script>
+</body></html>

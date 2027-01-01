@@ -1,0 +1,6 @@
+{
+  // Tells Cloudflare to publish only the "public" folder.
+  "name": "maxwealth360-glossary",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" }
+}

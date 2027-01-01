@@ -1,0 +1,453 @@
+[
+  {
+    "id": "annuity",
+    "term": "Annuity",
+    "tamil": "ஆண்டுத்தொகை",
+    "category": "Retirement & Goals",
+    "meaning": "A contract that turns a lump sum into regular income, often for life.",
+    "example": "At 60, Selvi uses part of her savings to buy an annuity and receives a payment every month.",
+    "question": "Where will your monthly income come from after you stop working?",
+    "publish": "2027-01-26"
+  },
+  {
+    "id": "asset-allocation",
+    "term": "Asset Allocation",
+    "tamil": "",
+    "category": "Investing",
+    "meaning": "How you divide your money between types of investment, such as shares, deposits and gold.",
+    "example": "A person who needs money in two years may hold more deposits than someone investing for 20 years.",
+    "question": "Does your mix match when you will need the money?",
+    "publish": "2027-01-27"
+  },
+  {
+    "id": "cashless-treatment",
+    "term": "Cashless Treatment",
+    "tamil": "",
+    "category": "Health Cover",
+    "meaning": "Hospital care where the insurer settles the approved bill directly with the hospital. You pay for anything not covered.",
+    "example": "Lakshmi is admitted to a network hospital. The insurer pays the approved amount and she pays the rest.",
+    "question": "Which hospitals near you accept your policy for cashless treatment?",
+    "publish": "2027-01-28"
+  },
+  {
+    "id": "claim-settlement-ratio",
+    "term": "Claim Settlement Ratio",
+    "tamil": "",
+    "category": "Jargon Buster",
+    "meaning": "The share of claims an insurer settled out of those it had to decide in a year.",
+    "example": "A ratio of 98% means about 98 of every 100 claims were settled. It does not show how fast or how much was paid.",
+    "question": "What else would you check besides this one number?",
+    "publish": "2027-01-29"
+  },
+  {
+    "id": "co-payment",
+    "term": "Co-payment",
+    "tamil": "",
+    "category": "Health Cover",
+    "meaning": "The share of every claim that you agree to pay yourself.",
+    "example": "With a 10% co-payment on an approved ₹1 lakh bill, you pay ₹10,000 and the insurer pays ₹90,000.",
+    "question": "Do your parents' health policies have a co-payment?",
+    "publish": "2027-01-30"
+  },
+  {
+    "id": "compounding",
+    "term": "Compounding",
+    "tamil": "கூட்டு வளர்ச்சி",
+    "category": "Investing",
+    "meaning": "Earning returns on your earlier returns as well as on the money you put in.",
+    "example": "₹1 lakh growing at an assumed 8% becomes ₹1.08 lakh in one year and about ₹2.16 lakh in ten.",
+    "question": "How many years does your money have to grow before you need it?",
+    "publish": "2027-01-31"
+  },
+  {
+    "id": "deductible",
+    "term": "Deductible",
+    "tamil": "",
+    "category": "Health Cover",
+    "meaning": "The amount you must pay before the insurance starts paying.",
+    "example": "With a ₹25,000 deductible on a ₹1 lakh approved bill, you pay ₹25,000 and the insurer pays ₹75,000.",
+    "question": "Could you pay your policy's deductible from savings today?",
+    "publish": "2027-02-01"
+  },
+  {
+    "id": "disclosure",
+    "term": "Disclosure",
+    "tamil": "தகவல் வெளிப்படுத்தல்",
+    "category": "Jargon Buster",
+    "meaning": "Giving the insurer true and complete answers about things that affect your policy, such as health, job and habits.",
+    "example": "Babu states in his application that he smokes. His premium may be higher, but a later claim is less likely to be disputed.",
+    "question": "Did you fill in and check your last insurance form yourself?",
+    "publish": "2027-01-12",
+    "live": true
+  },
+  {
+    "id": "diversification",
+    "term": "Diversification",
+    "tamil": "",
+    "category": "Investing",
+    "meaning": "Spreading money across different investments so that one bad result does not hurt everything.",
+    "example": "Arun holds deposits, gold and equity funds rather than putting all his savings into one share.",
+    "question": "What share of your savings depends on a single investment?",
+    "publish": "2027-02-02"
+  },
+  {
+    "id": "emergency-fund",
+    "term": "Emergency Fund",
+    "tamil": "அவசர கால நிதி",
+    "category": "Retirement & Goals",
+    "meaning": "Money kept aside, easy to withdraw, for sudden needs such as job loss or urgent repairs.",
+    "example": "A family spending ₹30,000 a month may aim for ₹1.8 lakh, which is six months of expenses.",
+    "question": "How many months could you manage without a salary?",
+    "publish": "2027-01-25"
+  },
+  {
+    "id": "exclusion",
+    "term": "Exclusion",
+    "tamil": "விலக்கு",
+    "category": "Jargon Buster",
+    "meaning": "A situation, illness or cost that the policy does not cover.",
+    "example": "A health policy may exclude cosmetic surgery, so the patient pays that bill.",
+    "question": "Have you read the exclusions page of your policy?",
+    "publish": "2027-01-16",
+    "live": true
+  },
+  {
+    "id": "family-floater",
+    "term": "Family Floater",
+    "tamil": "",
+    "category": "Health Cover",
+    "meaning": "One health policy with a single cover amount shared by the whole family.",
+    "example": "A ₹10 lakh floater covers four people. If one person uses ₹6 lakh, ₹4 lakh is left for everyone that year.",
+    "question": "Would one shared cover be enough if two people fell ill in the same year?",
+    "publish": "2027-02-03"
+  },
+  {
+    "id": "free-look-period",
+    "term": "Free-look Period",
+    "tamil": "",
+    "category": "Life Cover",
+    "meaning": "A short period after you receive a new policy in which you can read it and return it if you disagree with the terms.",
+    "example": "Vimal finds the payment term is longer than he expected, so he returns the policy within the free-look period.",
+    "question": "Did you read your last policy document within the first month?",
+    "publish": "2027-02-04"
+  },
+  {
+    "id": "grace-period",
+    "term": "Grace Period",
+    "tamil": "சலுகைக் காலம்",
+    "category": "Life Cover",
+    "meaning": "Extra days after the due date in which you can still pay the premium without the policy lapsing.",
+    "example": "Meena misses her due date by a week but pays within the grace period, so her policy continues.",
+    "question": "Do you have a reminder set for every premium due date?",
+    "publish": "2027-01-18",
+    "live": true
+  },
+  {
+    "id": "human-life-value",
+    "term": "Human Life Value",
+    "tamil": "",
+    "category": "Life Cover",
+    "meaning": "An estimate of the money your family would need to replace the income you would have earned.",
+    "example": "Someone who gives ₹6 lakh a year to the household, with 20 working years left, has a simple estimate of ₹1.2 crore.",
+    "question": "Is your current life cover based on a calculation or a guess?",
+    "publish": "2027-01-22"
+  },
+  {
+    "id": "inflation",
+    "term": "Inflation",
+    "tamil": "பணவீக்கம்",
+    "category": "Retirement & Goals",
+    "meaning": "The general rise in prices over time, which reduces what your money can buy.",
+    "example": "At an assumed 6% inflation, something that costs ₹1 lakh today would cost about ₹1.79 lakh in 10 years.",
+    "question": "Does your savings goal use today's price or the future price?",
+    "publish": "2027-01-23"
+  },
+  {
+    "id": "insurable-interest",
+    "term": "Insurable Interest",
+    "tamil": "காப்பீட்டு நலன்",
+    "category": "Jargon Buster",
+    "meaning": "A genuine financial reason to insure a person or thing, because you would lose money if it were harmed.",
+    "example": "You can insure your own shop because you would bear the loss. You cannot insure a stranger's shop in the same way.",
+    "question": "Who would suffer a financial loss if something happened to you?",
+    "publish": "2027-01-10",
+    "live": true
+  },
+  {
+    "id": "insurance",
+    "term": "Insurance",
+    "tamil": "காப்பீடு",
+    "category": "Jargon Buster",
+    "meaning": "A contract in which you pay a premium and the insurer agrees to pay for certain losses or events listed in the policy.",
+    "example": "Many shop owners pay a small premium each year. When a fire damages one insured shop, the insurer pays the covered loss.",
+    "question": "Which loss would be hardest for your family to pay for alone?",
+    "publish": "2027-01-02",
+    "live": true
+  },
+  {
+    "id": "lapse",
+    "term": "Lapse",
+    "tamil": "",
+    "category": "Life Cover",
+    "meaning": "When a policy stops giving full cover because the premium was not paid in time.",
+    "example": "Suresh forgot two premiums. His policy lapsed and he had to apply to revive it.",
+    "question": "Are any of your old policies lapsed without your knowledge?",
+    "publish": "2027-01-19",
+    "live": true
+  },
+  {
+    "id": "life-assured",
+    "term": "Life Assured",
+    "tamil": "காப்பீடு செய்யப்பட்டவர்",
+    "category": "Life Cover",
+    "meaning": "The person whose life is covered by the policy. This may or may not be the policyholder.",
+    "example": "A father buys a policy on his own life. He is both the policyholder and the life assured.",
+    "question": "Is the main earner in your family the one who is covered?",
+    "publish": "2027-01-08",
+    "live": true
+  },
+  {
+    "id": "life-insurance",
+    "term": "Life Insurance",
+    "tamil": "ஆயுள் காப்பீடு",
+    "category": "Life Cover",
+    "meaning": "A contract in which the insurer pays an agreed benefit if the insured person dies during the cover. Some policies also pay if the person survives the term.",
+    "example": "Senthil takes a life policy. If he dies while it is active and the claim is accepted, his family receives the death benefit.",
+    "question": "If your income stopped today, how long could your family manage?",
+    "publish": "2027-01-04",
+    "live": true
+  },
+  {
+    "id": "liquidity",
+    "term": "Liquidity",
+    "tamil": "",
+    "category": "Jargon Buster",
+    "meaning": "How quickly you can turn something into cash without losing much value.",
+    "example": "Money in a savings account is highly liquid. A plot of land is not, because a sale can take months.",
+    "question": "How much of your wealth could you use within one week?",
+    "publish": "2027-02-05"
+  },
+  {
+    "id": "maturity-benefit",
+    "term": "Maturity Benefit",
+    "tamil": "முதிர்வுப் பலன்",
+    "category": "Life Cover",
+    "meaning": "The amount a policy pays if the life assured survives to the end of the term. Plain term plans usually do not have one.",
+    "example": "Ganesh's savings policy reaches the end of its 20-year term, and he receives the maturity amount stated under its terms.",
+    "question": "Do you know when each of your policies matures?",
+    "publish": "2027-01-21",
+    "live": true
+  },
+  {
+    "id": "nav-net-asset-value",
+    "term": "NAV (Net Asset Value)",
+    "tamil": "",
+    "category": "Investing",
+    "meaning": "The price of one unit of a mutual fund, based on what the fund owns after costs.",
+    "example": "If the NAV is ₹50, an investment of ₹5,000 buys about 100 units. A low NAV does not mean a cheap fund.",
+    "question": "Have you ever picked a fund only because its NAV looked low?",
+    "publish": "2027-02-06"
+  },
+  {
+    "id": "nominee",
+    "term": "Nominee",
+    "tamil": "நியமனதாரர்",
+    "category": "Life Cover",
+    "meaning": "The person you name to receive the policy or account money if you die.",
+    "example": "Priya names her husband as nominee, so the insurer knows whom to pay.",
+    "question": "Have you checked your nominees since you married or had children?",
+    "publish": "2027-01-09",
+    "live": true
+  },
+  {
+    "id": "paid-up-policy",
+    "term": "Paid-up Policy",
+    "tamil": "",
+    "category": "Life Cover",
+    "meaning": "A policy that continues with reduced cover after you stop paying premiums, if its conditions are met.",
+    "example": "After paying for several years, Mohan stops. His policy stays active for a smaller amount.",
+    "question": "Do you know if your policy can become paid-up?",
+    "publish": "2027-02-07"
+  },
+  {
+    "id": "policy-term",
+    "term": "Policy Term",
+    "tamil": "பாலிசி காலம்",
+    "category": "Life Cover",
+    "meaning": "The number of years for which the policy provides cover.",
+    "example": "A 25-year policy bought at age 35 gives cover until about age 60.",
+    "question": "Will your cover last until your loans and children's education are finished?",
+    "publish": "2027-01-13",
+    "live": true
+  },
+  {
+    "id": "policyholder",
+    "term": "Policyholder",
+    "tamil": "பாலிசிதாரர்",
+    "category": "Life Cover",
+    "meaning": "The person who owns the policy, pays or arranges the premium and can make changes to it.",
+    "example": "Mala buys a policy on her husband's life. Mala is the policyholder, and her husband is the life assured.",
+    "question": "Do you know who is the policyholder on each policy in your family?",
+    "publish": "2027-01-07",
+    "live": true
+  },
+  {
+    "id": "pre-existing-disease",
+    "term": "Pre-existing Disease",
+    "tamil": "",
+    "category": "Health Cover",
+    "meaning": "A health condition you already had before you bought the health policy.",
+    "example": "Raja has diabetes when he applies. He declares it so that later claims are not disputed.",
+    "question": "Have you declared every known condition to your insurer?",
+    "publish": "2027-02-08"
+  },
+  {
+    "id": "premium",
+    "term": "Premium",
+    "tamil": "பிரீமியம்",
+    "category": "Life Cover",
+    "meaning": "The amount you pay, monthly, yearly or once, to keep an insurance policy active.",
+    "example": "Ravi pays ₹1,200 every month for his policy. That ₹1,200 is his premium.",
+    "question": "Do you know the total premium your family pays in a year?",
+    "publish": "2027-01-06",
+    "live": true
+  },
+  {
+    "id": "premium-paying-term",
+    "term": "Premium Paying Term",
+    "tamil": "பிரீமியம் செலுத்தும் காலம்",
+    "category": "Life Cover",
+    "meaning": "The number of years for which you must pay premiums. It can be shorter than the policy term.",
+    "example": "A policy may have a 21-year term but need premiums for only 15 years. Cover continues for the remaining 6 years.",
+    "question": "Do you know the exact year your premium payments will end?",
+    "publish": "2027-01-14",
+    "live": true
+  },
+  {
+    "id": "resolution",
+    "term": "Resolution",
+    "tamil": "தீர்மானம்",
+    "category": "Jargon Buster",
+    "meaning": "A firm decision to do something, such as putting your money and family protection in order.",
+    "example": "On 1 January, Kavitha resolves to list every policy her family owns and check each nominee by the end of the month.",
+    "question": "What one money decision will you complete this month?",
+    "publish": "2027-01-01",
+    "live": true
+  },
+  {
+    "id": "retirement-corpus",
+    "term": "Retirement Corpus",
+    "tamil": "ஓய்வூதிய நிதி",
+    "category": "Retirement & Goals",
+    "meaning": "The total savings you need by retirement to pay your living costs afterwards.",
+    "example": "If you need ₹40,000 a month after retirement, your corpus must fund ₹4.8 lakh in the first year alone.",
+    "question": "Have you worked out your own retirement figure?",
+    "publish": "2027-02-09"
+  },
+  {
+    "id": "revival",
+    "term": "Revival",
+    "tamil": "பாலிசி புதுப்பித்தல்",
+    "category": "Life Cover",
+    "meaning": "Bringing a lapsed policy back into force by meeting the insurer's conditions within the allowed time.",
+    "example": "Geetha's policy lapsed last year. She pays the overdue premiums with interest, gives a health declaration, and the insurer revives it.",
+    "question": "Do you have a lapsed policy that could still be revived?",
+    "publish": "2027-01-20",
+    "live": true
+  },
+  {
+    "id": "rider",
+    "term": "Rider",
+    "tamil": "",
+    "category": "Life Cover",
+    "meaning": "An optional extra benefit added to a main policy for an additional premium.",
+    "example": "An accident rider can pay an extra amount if death or disability is caused by an accident.",
+    "question": "Do you know which riders, if any, are on your policy?",
+    "publish": "2027-01-15",
+    "live": true
+  },
+  {
+    "id": "risk",
+    "term": "Risk",
+    "tamil": "இடர்",
+    "category": "Jargon Buster",
+    "meaning": "The chance that something harmful or costly may happen.",
+    "example": "A family that depends on one salary faces the risk of losing its whole income if that person dies or cannot work.",
+    "question": "What is the biggest money risk in your home today?",
+    "publish": "2027-01-03",
+    "live": true
+  },
+  {
+    "id": "sip-systematic-investment-plan",
+    "term": "SIP (Systematic Investment Plan)",
+    "tamil": "",
+    "category": "Investing",
+    "meaning": "A way to invest a fixed amount in a mutual fund at regular intervals. Returns are not guaranteed.",
+    "example": "Divya invests ₹2,000 on the 5th of every month instead of waiting to collect a large amount.",
+    "question": "Do you invest on a fixed date or only when money is left over?",
+    "publish": "2027-02-10"
+  },
+  {
+    "id": "sum-assured",
+    "term": "Sum Assured",
+    "tamil": "காப்பீட்டுத் தொகை",
+    "category": "Life Cover",
+    "meaning": "The amount of cover written in a life insurance policy. It is the base figure used to work out what the policy pays.",
+    "example": "A policy with a sum assured of ₹50 lakh uses that figure to calculate the death benefit for the family.",
+    "question": "Would your sum assured replace your income for at least 10 years?",
+    "publish": "2027-01-05",
+    "live": true
+  },
+  {
+    "id": "surrender-value",
+    "term": "Surrender Value",
+    "tamil": "சரண் மதிப்பு",
+    "category": "Life Cover",
+    "meaning": "The amount an insurer pays if you close certain policies before they mature. It can be less than you paid in.",
+    "example": "Anand closes his savings policy early and receives its surrender value, not the full maturity amount.",
+    "question": "Before closing a policy, have you compared it with the other options?",
+    "publish": "2027-02-11"
+  },
+  {
+    "id": "tax-deduction",
+    "term": "Tax Deduction",
+    "tamil": "வரிக் கழிவு",
+    "category": "Tax Basics",
+    "meaning": "An amount you can subtract from your income before tax is calculated, when the rules allow it.",
+    "example": "If ₹50,000 is allowed as a deduction on an income of ₹8 lakh, tax is worked out on ₹7.5 lakh.",
+    "question": "Do you know which deductions are allowed under the tax regime you chose?",
+    "publish": "2027-02-12"
+  },
+  {
+    "id": "term-insurance",
+    "term": "Term Insurance",
+    "tamil": "",
+    "category": "Life Cover",
+    "meaning": "Life insurance that covers you for a fixed number of years. A plain term plan pays only if you die during that period.",
+    "example": "Karthik takes a 30-year term plan. If he dies in year 12 and the claim is accepted, his family receives the cover amount.",
+    "question": "If your income stopped today, how long could your family manage?",
+    "publish": "2027-01-24"
+  },
+  {
+    "id": "underwriting",
+    "term": "Underwriting",
+    "tamil": "",
+    "category": "Jargon Buster",
+    "meaning": "The insurer's check of your health, age, income and habits before it decides to offer cover and at what price.",
+    "example": "After Deepa's medical test, the insurer accepts her application at a slightly higher premium.",
+    "question": "Is everything in your insurance application complete and true?",
+    "publish": "2027-01-11",
+    "live": true
+  },
+  {
+    "id": "waiting-period",
+    "term": "Waiting Period",
+    "tamil": "காத்திருப்புக் காலம்",
+    "category": "Health Cover",
+    "meaning": "The time after a health policy starts during which some illnesses or treatments are not covered.",
+    "example": "A policy may cover accidents from day one but make you wait before it covers a planned surgery.",
+    "question": "Do you know the waiting periods in your health policy?",
+    "publish": "2027-01-17",
+    "live": true
+  }
+]
